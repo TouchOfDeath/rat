@@ -23,3 +23,10 @@ pub fn get_icon(ext: &str) -> IconInfo {
         _ => IconInfo { icon: "", color: Color::Rgb { r: 200, g: 200, b: 200 } },
     }
 }
+
+pub fn get_dir_icon() -> IconInfo {
+    IconInfo {
+        icon: "", // Folder icon
+        color: Color::Rgb { r: 94, g: 234, b: 212 }, // Cyan/Teal
+    }
+}
